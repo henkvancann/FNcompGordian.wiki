@@ -44,7 +44,7 @@
 | Namecoin-based, "but Ethereum, could prove to be better for this purpose."
 | [https://blockstack.org/blockstack.pdf whitepaper blockstack]
 | Use [https://blockstack.org/docs/how-blockstack-works blockstack]
-| BLOCKCHAIN-ID, A BETTER IDENTITY - [[http://blog.onename.com/blockstack-bitcoin/ blockstack intro]
+| BLOCKCHAIN-ID, A BETTER IDENTITY - [http://blog.onename.com/blockstack-bitcoin/ blockstack intro]
 |[https://github.com/justinguy/onename-site Onename]
 | 
 | [https://wiki.namecoin.info/index.php?title=OneName wiki]
